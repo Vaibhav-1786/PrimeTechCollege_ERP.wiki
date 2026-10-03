@@ -1,5 +1,8 @@
-1. Create a feature branch.
-2. Keep changes scoped to the relevant frontend/backend/database area.
-3. Never commit secrets or `.env` files.
-4. Test affected features before opening a pull request.
-5. Include database migration/setup notes when schema changes are required.
+1. Create a focused branch.
+2. Keep SQL schema changes in clearly named files.
+3. Update API and Wiki documentation when endpoint behavior changes.
+4. Test Student, Faculty and Admin flows affected by the change.
+5. Never commit secrets, bot tokens or real student data.
+6. For larger changes, open an issue first.
+
+The project is released under the MIT License.
