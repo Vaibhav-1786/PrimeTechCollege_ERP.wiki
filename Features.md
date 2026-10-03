@@ -1,7 +1,39 @@
-- Campus community: social feed, clubs, events, real-time chat, notifications, study/resources and profiles.
+## Academic
 
-- Academics: timetables, results/marksheets, attendance and AI assistant.
+- Student and faculty management
+- Attendance
+- Results and marksheets
+- Timetable
+- Study/resources area
+- Placements
 
-- Administration: admissions, fee management, receipts, Razorpay payments, student/faculty records, suggestions, transportation, activity log and Telegram bot.
+## Campus community
 
-- Public pages: landing, campus tour, Apply Now, public fees and rules/regulations.
+- Social feed
+- Posts, likes and comments
+- Clubs
+- Events
+- Messaging/chat
+- Notifications
+- Profiles and suggested people
+
+## Administration
+
+- Admin dashboard
+- Admissions
+- Fee structures, categories and receipts
+- Faculty/student records
+- Suggestions moderation
+- Transportation
+- Activity log
+
+## AI and external services
+
+- AI assistant backed by OpenRouter
+- Razorpay payment integration
+- Telegram bot/webhook integration
+- Realtime communication through Socket.IO
+
+## Student experience
+
+The student dashboard brings together academic information, fees, timetable, results, community features, AI assistant, resources, suggestions and profile functionality.
