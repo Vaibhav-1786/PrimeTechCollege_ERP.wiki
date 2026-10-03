@@ -1,15 +1,48 @@
-## General prerequisites
+## Prerequisites
 
-Install the runtime/tooling listed in [[Tech-Stack]] and the repository README.
+- Node.js 18+
+- PHP 8+ with `pdo_mysql` and `curl`
+- MySQL 8+
 
-## Configuration
+## 1. Database
 
-Create the documented `.env` files from the supplied `.env.example` files. Never commit real credentials.
+Run the base schema, then module schemas, patches and seeds in the order documented by the repository README.
 
-## Database
+```bash
+mysql -u root -p < database/schema.sql
+```
 
-Apply the repository database schema and migrations/seeds in the order documented in the main README.
+Then load the module schemas such as admissions, faculty modules, messages, fees, results, timetable, suggestions, transportation and Telegram, followed by the documented patch/fix SQL files.
 
-## Services
+Finally load the seed files for base data, admissions, faculty modules and timetable.
 
-Install backend dependencies, start the API/realtime/analytics services required by the project, then install frontend dependencies and run the frontend development server.
+## 2. PHP API
+
+```bash
+cd backend
+php -S localhost:8000 api/router.php
+```
+
+The router is important for `PATH_INFO`-based API routes.
+
+## 3. Realtime server
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+Default realtime server: `http://localhost:3001`
+
+## 4. Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173`.
+
+The Vite proxy can route `/api` to the local PHP service; the repository README notes that local API base values may need adjustment in `frontend/src/utils/api.js`.
